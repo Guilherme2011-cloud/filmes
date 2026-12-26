@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Filmes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-title" content="Filmes">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#14181f;color:#f2efe8;font:18px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit;border:0;border-radius:10px;-webkit-appearance:none;margin:0}
+button{background:#2b3341;padding:0 18px;min-height:50px;cursor:pointer}
+button:active,a:active{opacity:.6}
+button:focus,input:focus,a:focus{outline:3px solid #ffb84d}
+a{color:inherit;text-decoration:none}
+#topo{background:#1d232d;padding:14px 20px 6px;position:-webkit-sticky;position:sticky;top:0;z-index:2}
+#q{background:#fff;color:#14181f;height:52px;padding:0 16px;width:100%}
+#abas{overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;padding:12px 0 8px}
+#abas button{margin-right:8px}
+#abas button.on{background:#ffb84d;color:#14181f;font-weight:600}
+#corpo{padding:16px 20px 40px;max-width:1100px;margin:0 auto}
+.nota{color:#aab2c0;font-size:16px;margin:0 0 12px}
+.grade{margin:0 -8px;overflow:hidden}
+.item{float:left;width:33.333%;padding:8px}
+.item a{display:block;height:240px;overflow:hidden;background:#1d232d;border-radius:10px;cursor:pointer}
+.capa{display:block;width:100%;height:144px;background:#2b3341 center/cover no-repeat;position:relative}
+.capa i{position:absolute;right:8px;bottom:8px;background:#14181f;padding:1px 8px;border-radius:6px;font-style:normal;font-size:15px}
+.capa b{position:absolute;left:12px;right:12px;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%);text-align:center;font-size:23px;line-height:1.15}
+.tit{display:block;padding:10px 12px 0;font-size:17px;line-height:1.25;max-height:54px;overflow:hidden}
+.sub{display:block;padding:4px 12px 0;font-size:15px;color:#aab2c0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.largo{display:block;width:100%;margin:16px 0 0;background:#2b3341;border-radius:10px;padding:14px 18px;text-align:center}
+.forte{background:#ffb84d;color:#14181f;font-weight:600}
+#tocador{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:#000;z-index:5}
+#tocador.on{display:block}
+#barra{padding:10px;background:#14181f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nome{margin-left:14px}
+#video{display:block;width:100%;height:56.25vw;max-height:78vh;background:#000}
+#estado{padding:14px 18px}
+@media (max-width:600px){.item{width:50%}}
+</style>
+</head>
+<body>
+<div id="topo"><input id="q" type="search" placeholder="Buscar filme ou ator" autocomplete="off" aria-label="Buscar filme ou ator"><div id="abas"></div></div>
+<div id="corpo"></div>
+<div id="tocador"><div id="barra"><button id="voltar">Voltar</button><span id="nome"></span></div>
+<video id="video" controls playsinline webkit-playsinline preload="metadata"></video><div id="estado"></div></div>
+<script>
+(function () {
+  'use strict';
+  var DADOS = "#Mais conhecidos\njBUaAHxS9NQ|Os Mercenários 2||102|A|Stallone, Chuck Norris\nJ4vAWY0b-n0|Rota de Fuga||108|A|Stallone, Schwarzenegger\nLaTNkaqMZvM|Presságio||116|V|Nicolas Cage\nCuc1YNgDNv0|Fomos Heróis||130|D|Mel Gibson\n51tVhDtkf8o|Jogo de Espiões||122|A|Brad Pitt, Robert Redford\nqbkhrJHfxbg|Insônia||114|S|Christopher Nolan\ncngoE51-Sj8|Guerra ao Terror|2008|131|D|\n9Gznewfxt7c|Ali||149|D|Will Smith\nXFEckSt2QtI|Caçadores de Emoção||122|A|Keanu Reeves\nfoAgxUMgdww|O Último Desafio||100|A|Schwarzenegger\nkjELj93EQHA|Fim dos Dias||114|T|Schwarzenegger\nc6cajsx20xI|Hurricane - O Furacão||141|D|Denzel Washington\nBmO7r3a2mAY|O Grande Desafio|2007|121|D|Denzel Washington\nje-_M9C8Yo4|O Leitor|2008|113|D|\nBkIZWCUu8Go|Meia-Noite em Paris|2011|94|C|\n8Fm2mXvJnI4|Psicopata Americano|2000|94|S|Christian Bale\nDINFAnWL1vI|O Último Caçador de Bruxas||99|V|Vin Diesel\nVaq7YB2VOv0|Mortdecai: A Arte da Trapaça||98|C|Johnny Depp\nlsigSAgYfNw|O Último Portal||128|S|Johnny Depp\naf7ynNiRFKQ|A Família||111|C|Robert De Niro\nFfcmeuSbf1w|Última Viagem a Vegas||101|C|Robert De Niro\n0pwy1UQcS3I|Vigaristas em Hollywood||100|C|Robert De Niro, Morgan Freeman\nwBAqZwNiIBM|Xeque-Mate||108|S|Bruce Willis\nQdCA7btUi_E|Refém||106|S|Bruce Willis\nHSCWH1U7-qw|O Mito||121|V|Jackie Chan\nNQbFmAm-fLY|Três Ladrões e um Bebê|2006|126|C|Jackie Chan\nlDhMhplIL5Y|Missão Quase Impossível||94|C|Jackie Chan\npGmkAHB0TFU|Volta ao Mundo em 80 Dias||114|V|Jackie Chan\nluNHiyf2FFo|Rogue, o Assassino||96|A|Jet Li, Jason Statham\nIb9E9ke0RSE|Caos||103|S|Jason Statham\ncVEl1ohYbyY|O Código||89|A|Jason Statham\nmddlgdWmR5A|13: O Jogador||90|S|Jason Statham\nDs5RvS0zrCI|Efeito Dominó|2008|107|S|Jason Statham\nUkFrEsjGf30|Herança de Sangue||88|A|Mel Gibson\njY62dhnuaNw|A Perseguição|2011|117|A|Liam Neeson\nUI7D0hWeuYk|Legado Explosivo||98|A|Liam Neeson\n19lMoHIW30U|Terra Selvagem||106|S|\nOiAZM5FRkzs|Passageiros||88|S|Anne Hathaway\nfz5JxQqXegc|Lembranças||108|D|Robert Pattinson\nfKyy2hvfOQI|Entre Irmãos||100|D|Natalie Portman\n1Emsw6zid1M|O Golpista do Ano||92|C|Jim Carrey, Rodrigo Santoro\nnWVI6Upp9Yg|O Diário de uma Babá||101|C|Scarlett Johansson\n#Mais recentes\nbEZ-eebj6XQ|Antes que Termine o Dia|2026|95|R|\nb_9vnrqPAaM|Soberano|2025|100|D|\nLORS2DK42Ao|Primeira Batalha da Sua Vida|2025|116|D|\nw7Ra6e7FGaQ|O Quarto de Mariana|2025|131|D|\n1AL1Rv9Orqk|Palavras de Guerra|2025|117|D|\naR2wsa5-YeI|O Suspeito|2024|91|A|\n47q9fjAl46U|O Enigma do Portal|2024|146|V|\nFcGJTy23fHs|Pacto de Sangue|2024|111|A|\nXrZQygGWbYk|Outbreak: O Surto|2024|86|T|\nclhZ2UV62tE|Bangkok Dog|2024|88|A|\nDGZsRoKYXPI|Fuga da Alemanha|2024|97|D|\nE0oQMY0gMH4|Matador Improvável|2024|94|A|\nWyDG-js7nSA|Você Vai Morrer em 6 Horas|2024|91|S|\ncBQF9FX94sI|Mouse Trap|2024|80|T|\naNCdtM8YvJc|Seals: Operação Resgate|2023|125|A|\nK73SwHUNCi0|Tempestade de Gelo|2023|86|A|\njRh19ENpSkw|Texano Por Acaso|2023|103|C|\nAlUwDTsjSfI|Coração de Campeão|2023|86|D|\nJHVmaCitEO8|Férias na Fazenda|2023|94|F|\n3imkeqUKNW0|O Juramento|2023|103|A|\nZCrffDDD3zs|O Voto de Irena|2023|120|D|\nwRwfDCGNPzA|A Arma|2023|83|A|\nrRwdoRIEWTs|A Fúria de Drácula|2023|85|T|\ntGtAZChijHM|Meu Vizinho Adolf|2022|95|C|\nTc3zDqY0sP0|Shin Ultraman|2022|112|V|\ns8Kqj2IKKU4|Renegados|2022|91|A|\nDrLzu_xMpKw|Contato Zero|2022|95|S|\nytAOeku1dow|A Guerra dos Deuses|2022|127|V|\nWUXFKnxwwkE|Perseguição Sem Trégua|2022|97|A|\n7vUR_GFZ0Nc|D'Artagnan, o 4º Mosqueteiro|2022|85|V|\nLVL8KqsLKNY|Perigo no Recife|2022|92|S|\njRJZXVjKais|O Armário Mágico|2022|106|C|Filme nacional\nKOKtEpjd8yg|Conquista|2021|91|A|Morgan Freeman\nBAJ6qM2wfcM|O Resgate - O Dia da Redenção|2021|99|A|\nfxKvflYecaU|O Motorista|2021|95|A|\nMRlmrt-2SJw|Como Assaltar um Banco|2021|98|C|\nyL_gY2VXCC8|Operação Divórcio|2021|103|C|\n7QwpTUw7RgM|Plano A|2021|109|D|\nmlZQxLTlLJc|Inferno na Montanha|2021|114|A|\nunZNkxRjMHc|Brigada Heroica|2021|123|A|\nZUefd1V0Jco|Fúria|2021|107|A|\nOjDjJ_gKXcs|Os 800|2020|148|D|Guerra\nE0Nfhllea2U|Voltando à Ativa|2020|113|A|\nRZ74Q86nNX8|Arthur & Merlin: Os Cavaleiros de Camelot|2020|88|V|\n#Ação e aventura\nVnHSQ4ZPvE4|O Imperador||99|A|Nicolas Cage\n_UQYaSQpNO4|Fúria||98|A|Nicolas Cage\n7W2T-QgfeKY|Perigo em Bangkok|2008|94|A|Nicolas Cage\nyZqakD5BYLg|211: O Grande Assalto||87|A|Nicolas Cage\nyqWj1OGBb4Y|Fuga Implacável|2012|87|A|Bruce Willis, Henry Cavill\nEUj5xYB2Esk|Centro de Trauma|2019|87|A|Bruce Willis\nHgBIYP9QzlI|Sobreviver à Noite||85|A|Bruce Willis\nk0PkIQ0jaVg|A Máquina||95|V|Bruce Willis\n6Z7KH4fNgWA|Caçada Brutal||101|A|Bruce Willis\nUMD56fE1e1E|Memória de um Crime||96|S|Stallone\nGiMw3ZLSxMY|Timecop: O Guardião do Tempo|1994|92|V|Van Damme\nKDNHPdGEswk|Kickboxer: O Desafio do Dragão|1989|97|A|Van Damme\nD-jZWxu0DPg|Ruas em Guerra||99|A|Van Damme\nSJk6D6VmlJQ|A Irmandade||96|A|Van Damme\nx1VaagH1XS0|Lukas||87|A|Van Damme\n9OP2ZAPyTxc|A Hora do Acerto||122|A|Jackie Chan\n1tYtOCzCJmU|A Saga do Dragão|1983|92|A|Jackie Chan\nOfbjRc8g244|Shaolin Contra os 12 Homens de Aço|1976|107|A|Jackie Chan\nwB1oDy9gy2o|Hitman - O Rei dos Assassinos|1998|105|A|Jet Li\nQrNTfxd9kiI|Máscara Negra|1996|99|A|Jet Li\nWa9KBc_N-YY|Johnny Mnemonic: O Cyborg do Futuro||92|V|Keanu Reeves\nvuHb33JYtyU|A Irmandade da Justiça||94|A|Keanu Reeves\n0wEGADCBnnw|Jogo Entre Ladrões||102|A|Morgan Freeman, Antonio Banderas\n7YEBYYApGBg|O Contrato||96|A|Morgan Freeman\n9zzi8JlOdG0|O Franco-Atirador|2015|114|A|\n8R0PASaDnDM|O Imperador||107|A|Chow Yun-Fat\n85QqfOxoE5M|Valhalla - A Lenda de Thor|2019|104|V|\nD6u-UrMxf9M|Wu Kong - Contra a Ira dos Deuses|2017|122|V|\nmFMERx2Rojg|Lobo Guerreiro 2||123|A|\nGMX-46ddgBg|A Vilã||123|A|\nzYrUbSy_DI4|Arn: O Cavaleiro Templário||133|V|\nZVrE1knSyQc|72 Horas|2010|126|S|\nnw9fU3gzWVM|Milagre na Caverna||103|D|\nX8VNyQKBoNY|Pânico na Torre|2012|121|A|\nCOic1wPTU-M|O Himalaia: No Limite da Vida|2015|124|D|\n#Suspense e terror\nWzFHvEorWd4|O Grito 2|2006|102|T|\nyeZAljKYgTI|A Bruxa de Blair|1999|81|T|\n4qKqaqobXsE|H2: Halloween 2|2009|105|T|\nCfuAh0RD1VA|Um Lobisomem Americano em Paris|1997|96|T|\nCoGSpwFItm8|Na Hora da Zona Morta|1983|100|S|David Cronenberg\nqKAlbHBVlA4|O Duende|1993|91|T|Jennifer Aniston\n0i_m1-LWNP4|Os Mensageiros 2|2009|93|T|\n-gcoyRE7Mjk|Cubo Zero||96|S|\nT1ikBxqaMSA|Pânico em Alto Mar|2006|94|S|\nrtDTyPO0KVY|Os Condenados||113|A|\n5DjnCWIZVis|Possuídos||100|S|Michael Shannon\nmH8t22CU2Ec|Bata Antes de Entrar||97|S|Keanu Reeves\nDOJiCa9Bib8|O Protetor||87|S|Anthony Hopkins\nBEQVBHftluQ|A Carta||88|S|Winona Ryder\n-mgYbKkLOKo|Fúria da Natureza||148|S|\n5U7y4-O8VAk|Crimes Ocultos||131|S|\nQCT6ZHuSqjE|Departamento Q: Sem Limites||119|S|\n4ajBwp3pp-A|Antes Que o Diabo Saiba Que Você Está Morto|2007|111|S|\nbWaakFBcSmM|Rise - A Ressurreição||115|T|\nyWPnpreOhGE|Instinto Voraz||89|T|Frank Grillo\n#Comédia e romance\nWTQgaGV2o3A|A Hora do Rango||93|C|Ryan Reynolds\nrAJ82OXHAQU|Para o Que Der e Vier||110|C|Owen Wilson\nISVz5btpr4w|Correndo Atrás de um Pai|2017|112|C|Owen Wilson\nQeJ9ltrjE4g|Charlie, Um Grande Garoto||93|C|Robert Downey Jr.\nv_HemrXtiQQ|Um Crime Nada Perfeito||85|C|Morgan Freeman\nWGI0sipG6uQ|Funcionário do Mês|2006|104|C|\nKKUzspTjUEI|Sexy por Acidente||106|C|\nc_b2Med41wM|Hércules em Nova York||92|C|Schwarzenegger\n7O2ua1G61EU|Dr. T e as Mulheres|2000|121|C|Richard Gere\n0HuUdjBNQLc|Coincidências do Amor|2010|97|C|\ncq_uHhHvR_w|Você Vai Conhecer o Homem dos Seus Sonhos|2010|98|C|\nbLRQ6cR3riw|Alex & Emma||95|R|\nXpdg-tUt5X0|Corações Apaixonados||117|R|Angelina Jolie\nn68c7e1lXW0|Guerra dos Sexos|2015|84|C|\nBBt_0SX-41A|A Volta dos Tomates Assassinos|1988|98|C|\n2D62WpX1eaY|Uma Pistola para Djeca|1969|102|C|Mazzaropi\nkSyi4gIN89g|Chofer de Praça|1959|96|C|Mazzaropi\nf2uiovcTuFc|O Vendedor de Linguiça||94|C|Mazzaropi\n#Drama e fatos reais\nAejT9N17sF0|Pais e Filhas||116|D|Russell Crowe\nkICDoV8H4io|Amores Divididos||104|D|Samuel L. Jackson\nAw22iDmom8o|Um Lugar para Recomeçar||103|D|\ngwxaXUWT_gI|Tucker: Um Homem e Seu Sonho|1988|106|D|Francis Ford Coppola\nrP0WfAKgVLQ|Um Novo Despertar||85|D|Mel Gibson\nLyvuW_zJle4|Hamburger Hill|1987|108|D|Guerra\na_-NEkY94-U|A Espiã Vermelha||100|D|Judi Dench\nCnLTyq20uvg|Sobibor||101|D|Guerra\nUENSxuV0-Eg|Radioactive|2019|109|D|\nNOCFLqSfA1Y|Iris|2001|91|D|Kate Winslet\nTcdvT-Ukx_Y|As Aventuras de Molière|2007|115|C|\nRxWyXbbFKjA|Eu, Christiane F.|1981|130|D|\nTzECk3Kmlr8|Coriolano||122|D|Gerard Butler\n#Família e animação\nu_SaH47mrcE|A Loja Mágica de Brinquedos||94|F|Natalie Portman\ntgx8lcbHBXk|Deu a Louca nos Bichos||91|F|Brendan Fraser\neHGevL2Vwhc|Mais de Mil Palavras||92|F|\nbxBxpVli6kA|Hellboy: A Espada das Tempestades||76|F|\nOsaDNQ45XZQ|As Aventuras de Ozzy||88|F|\nKzcIjrHadwU|Foodiverso - Uma Galáxia em Perigo|2019|83|F|\nN5bdy3BvyjU|A Pequena Bruxa|2018|103|F|\ngpE5HzBtPEY|Esqueceram de Nós||107|F|";
+  var CLASSICOS = "anoitedosmortosvivos1968dublado|A Noite dos Mortos-Vivos (1968) Dublado.mp4|A Noite dos Mortos-Vivos|1968|96|T|Dublado\no-cangaceiro-lima-barreto-1953|O CANGACEIRO, de Lima Barreto (1953).mp4|O Cangaceiro|1953|94|V|Lima Barreto\n1955-rio-40-graus-nelson-pereira-dos-santos|Rio, 40 Graus (1955) - Nelson Pereira dos Santos.ia.mp4|Rio, 40 Graus|1955|91|D|Nelson Pereira dos Santos\nsinha-moca-filme-1953|Sinhá Moça (Filme, 1953).ia.mp4|Sinhá Moça|1953|105|D|Vera Cruz\npaixaoflix-series-mazzaropi-sai-da-frente-1952|Mazzaropi.Sai.da.Frente.1952.ia.mp4|Sai da Frente|1952|77|C|Mazzaropi\nMataroucorrer.1954.720p|Matar ou Correr _ Com Grande Otelo e Oscarito (Carlos Manga_ 1954) _ melhor definição áudio e imagem(720P_HD).ia.mp4|Matar ou Correr|1954|87|C|Oscarito, Grande Otelo\nCarnavalNoFogoWatsonMacedo1949|Carnaval no fogo (Watson Macedo, 1949).mp4|Carnaval no Fogo|1949|77|C|Oscarito, Grande Otelo\n1950-aviso-aos-navegantes|1950 - Aviso aos navegantes.mp4|Aviso aos Navegantes|1950|111|C|Oscarito, Grande Otelo\ntico-tico-no-fuba-1952-720-p-hd|Tico-Tico no Fubá - 1952 (1080p)(720P_HD).ia.mp4|Tico-Tico no Fubá|1952|104|D|Vera Cruz\ncaicara-filme-1950|Caiçara  (Filme, 1950).ia.mp4|Caiçara|1950|91|D|Vera Cruz\nfloradas.na.-serra|Floradas.na.Serra.mp4|Floradas na Serra|1954|96|D|Cacilda Becker\nBrioOGildaDeAbreu1946|Ébrio, O (Gilda de Abreu, 1946).mp4|O Ébrio|1946|125|D|Vicente Celestino\naloalocarnavaladhemargonzaga1936|Alô, alô, carnaval (Adhemar Gonzaga, 1936).mp4|Alô, Alô, Carnaval|1936|77|C|Carmen Miranda\no-saci-1953|O Saci (1953).mp4|O Saci|1953|64|F|Monteiro Lobato\nnosferatu1922legendadootimaqualidade|Nosferatu - 1922 - Legendado (Ótima Qualidade).mp4|Nosferatu|1922|94|T|Mudo, legendado\no-gabinete-do-dr.-caligari-1920|O Gabinete do Dr. Caligari (1920).mp4|O Gabinete do Dr. Caligari|1920|77|T|Mudo\no-garoto-1921-de-charles-chaplin-filme-completo-e-legendado-em-portugues|O Garoto 1921 de Charles Chaplin filme completo e legendado em português.ia.mp4|O Garoto|1921|68|C|Chaplin, legendado\nEmBuscaDoOuro|Em busca do ouro.mp4|Em Busca do Ouro|1925|87|C|Chaplin\nageneral1926legendado|A General (1926) Legendado.mp4|A General|1926|78|C|Buster Keaton, legendado";
+  var CANAIS = [['NetMovies','UCetITyXUBHTTv0P8UJET7tQ'],['NetMovies Ação','UCSkBHTQr29FdMU8klx-yFCg'],['NetMovies Clássicos','UCklg72s4SymWVrriqiUgXhw'],['NetMovies Suspense','UCBIRfRFt5Qm342yvYh_7Wcw'],['NetMovies Comédia','UCj6_TTox6oA8Q_clgNLZYYw'],['Looke','UCK5RRQ3TdwAbbCWrtnXsN3Q'],['Film Plus','UCXi7MtdQ4JeEQN9CQ-w9syA'],['Film Plus Action','UCtu-2rzZC-a2KMyYu6o5JTw'],['Swen Filmes','UCoBSoU_ho6gYEsEdO72h1Zg'],['Adrenalina Pura','UCWFovw8iyHBezTmaEWEV0RA'],['Noite de Filmes','UCQDVoD6MryrEDIJoRndD25Q'],['Cinema de Ação Total','UCsr0TOJJspfI741SoEqrVSg']];
+  var TV = [['TV Brasil','https://tvbrasil-stream.ebc.com.br/index.m3u8'],['TV Cultura','https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8']];
+  var PC = 'app=desktop&persist_app=1', POR_VEZ = 30;
+  var filmes = [], secoes = [], atual = '', limite = POR_VEZ, tocando = null, espera = null;
+
+  function el(id) { return document.getElementById(id); }
+  function novo(tag, classe, texto) {
+    var e = document.createElement(tag);
+    if (classe) { e.className = classe; }
+    if (texto) { e.appendChild(document.createTextNode(texto)); }
+    return e;
+  }
+  function limpar(e) { while (e.firstChild) { e.removeChild(e.firstChild); } }
+  function simples(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function guardar(k, v) { try { if (v === null) { localStorage.removeItem(k); } else { localStorage.setItem(k, v); } } catch (e) {} }
+  function ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  (function () {
+    var linhas = DADOS.split('\n'), i, p, s = '';
+    for (i = 0; i < linhas.length; i++) {
+      if (linhas[i].charAt(0) === '#') { s = linhas[i].slice(1); secoes.push(s); continue; }
+      p = linhas[i].split('|');
+      if (p.length > 4) { filmes.push({ yt: p[0], t: p[1], a: p[2], m: p[3], g: p[4], e: p[5] || '', s: s }); }
+    }
+    s = 'Clássicos sem YouTube'; secoes.push(s);
+    linhas = CLASSICOS.split('\n');
+    for (i = 0; i < linhas.length; i++) {
+      p = linhas[i].split('|');
+      if (p.length > 5) { filmes.push({ src: 'https://archive.org/download/' + p[0] + '/' + encodeURIComponent(p[1]), capa: 'https://archive.org/services/img/' + p[0], t: p[2], a: p[3], m: p[4], g: p[5], e: p[6] || '', s: s }); }
+    }
+    secoes.push('TV ao vivo'); secoes.push('Todos os canais');
+  })();
+
+  function cartao(f) {
+    var d = novo('div', 'item'), a = novo('a'), c = novo('span', 'capa'), sub = [];
+    if (f.yt) { a.href = 'https://www.youtube.com/watch?v=' + f.yt + '&' + PC; c.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + f.yt + '/mqdefault.jpg")'; }
+    else { a.href = '#'; a.onclick = function () { tocar(f); return false; }; if (f.capa) { c.style.backgroundImage = 'url("' + f.capa + '")'; } else { c.appendChild(novo('b', '', f.t)); } }
+    if (f.m) { c.appendChild(novo('i', '', Math.floor(f.m / 60) + 'h' + ('0' + f.m % 60).slice(-2))); }
+    if (f.a) { sub.push(f.a); }
+    if (f.e) { sub.push(f.e); }
+    a.appendChild(c); a.appendChild(novo('span', 'tit', f.t)); a.appendChild(novo('span', 'sub', sub.join('  ')));
+    d.appendChild(a);
+    return d;
+  }
+  function link(texto, url, forte) { var a = novo('a', 'largo' + (forte ? ' forte' : ''), texto); a.href = url; return a; }
+
+  function desenhar() {
+    var corpo = el('corpo'), q = simples(el('q').value.replace(/^\s+|\s+$/g, '')), lista = [], i, f, g, b;
+    limpar(corpo);
+    if (!q && atual === 'Todos os canais') {
+      corpo.appendChild(novo('p', 'nota', 'Canais de filmes dublados no YouTube, com milhares de títulos. Abrem no site do YouTube.'));
+      for (i = 0; i < CANAIS.length; i++) { corpo.appendChild(link(CANAIS[i][0], 'https://www.youtube.com/channel/' + CANAIS[i][1] + '/videos?' + PC)); }
+      return;
+    }
+    if (!q && atual === 'TV ao vivo') { for (i = 0; i < TV.length; i++) { lista.push({ t: TV[i][0], src: TV[i][1], vivo: true }); } }
+    else {
+      for (i = 0; i < filmes.length; i++) {
+        f = filmes[i];
+        if (q ? simples(f.t + ' ' + f.e + ' ' + f.a).indexOf(q) >= 0 : f.s === atual) { lista.push(f); }
+      }
+    }
+    if (!q && atual === 'Clássicos sem YouTube') { corpo.appendChild(novo('p', 'nota', 'Tocam aqui mesmo, direto do Archive.org, sem anúncio.')); }
+    if (q && !lista.length) { corpo.appendChild(novo('p', 'nota', 'Não está na seleção. Procure entre os outros filmes dublados:')); }
+    g = novo('div', 'grade');
+    for (i = 0; i < lista.length && i < limite; i++) { g.appendChild(cartao(lista[i])); }
+    corpo.appendChild(g);
+    if (lista.length > limite) {
+      b = novo('button', 'largo', 'Mostrar mais');
+      b.onclick = function () { limite += POR_VEZ; desenhar(); };
+      corpo.appendChild(b);
+    }
+    if (q) { corpo.appendChild(link('Procurar no YouTube', 'https://www.youtube.com/results?search_query=' + encodeURIComponent(el('q').value + ' filme completo dublado') + '&sp=EgIYAg%253D%253D&' + PC, true)); }
+  }
+
+  function abrirSecao(s) {
+    var bs = el('abas').getElementsByTagName('button'), i;
+    atual = s; limite = POR_VEZ; el('q').value = '';
+    for (i = 0; i < bs.length; i++) { bs[i].className = secoes[i] === s ? 'on' : ''; }
+    guardar('f:secao', s);
+    desenhar(); window.scrollTo(0, 0);
+  }
+  (function () {
+    var i;
+    for (i = 0; i < secoes.length; i++) {
+      (function (s) { var b = novo('button', '', s); b.onclick = function () { abrirSecao(s); }; el('abas').appendChild(b); })(secoes[i]);
+    }
+    abrirSecao(secoes.indexOf(ler('f:secao')) >= 0 ? ler('f:secao') : secoes[0]);
+  })();
+  el('q').oninput = function () { clearTimeout(espera); espera = setTimeout(function () { limite = POR_VEZ; desenhar(); }, 300); };
+
+  /* tocador dos clássicos e da TV; guarda onde parou */
+  function estado(t) { limpar(el('estado')); el('estado').appendChild(document.createTextNode(t)); }
+  function salvar() {
+    var v = el('video');
+    if (!tocando || tocando.vivo || !isFinite(v.duration) || v.currentTime < 30) { return; }
+    guardar('f:' + tocando.src, v.currentTime > v.duration - 120 ? null : String(Math.floor(v.currentTime)));
+  }
+  function tocar(f) {
+    var v = el('video'), p;
+    tocando = f;
+    limpar(el('nome')); el('nome').appendChild(document.createTextNode(f.t));
+    el('tocador').className = 'on';
+    estado('Carregando. Se não começar sozinho, toque no play.');
+    v.src = f.src; v.load(); p = v.play();
+    if (p && p['catch']) { p['catch'](function () {}); }
+  }
+  el('video').addEventListener('loadedmetadata', function () {
+    var s = tocando && !tocando.vivo ? parseInt(ler('f:' + tocando.src), 10) : 0;
+    if (s > 0) { try { this.currentTime = s; } catch (e) {} }
+  });
+  el('video').addEventListener('playing', function () { estado(''); });
+  el('video').addEventListener('error', function () { if (tocando) { estado('Não abriu. A fonte pode estar fora do ar; tente outro.'); } });
+  setInterval(salvar, 15000);
+  window.addEventListener('pagehide', salvar);
+  el('voltar').onclick = function () {
+    var v = el('video');
+    salvar(); tocando = null; v.pause(); v.removeAttribute('src'); v.load(); el('tocador').className = '';
+  };
+})();
+</script>
+</body>
+</html>
